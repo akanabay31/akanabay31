@@ -2,7 +2,7 @@
 
 I'm a second-year Data Science student at Purdue University, interested in applications of statistical analysis, machine learning, and programming to solve complex problems.
 
-Currently, I'm looking for Summer 2027 internship opportunities in data analytics, data science, and related disciplines!
+Currently, I'm looking for Summer 2027 internship opportunities in data analytics, data science, and related disciplines!\
 Contact: allison.kanabay@gmail.com
 
 ## What I'm up to
